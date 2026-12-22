@@ -81,7 +81,7 @@
 
 ###
 
-<h2 align="left" id="my-opensource"> 🤝 My Open Source Contributions 🌐💙 </h2>
+<h2 align="left" id="my-opensource"> My Open Source Contributions  </h2>
 
 | 🎁 Repo | ⭐ Stars | 📚 Forks | 🛠 Tech Stack | 👥 Contributors | ✅ My Contributions |
 | --- | --- | --- | --- | --- | --- |
